@@ -4,8 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
 </head>
 <body>
     
+    <main class="split-main">
+    <section class="sidebar">
+        <div class="logo-container">
+        <img src="odin-lined.png" alt="Odin Logo">
+        <h1>ODIN PROJECT</h1>
+    </div>
+        <p>Photo by <u>Hallie West</u> on <u>Unsplash</u></p>
+      </section>
+
+    <section class="form-container">
+        <h3>   This is not a real online service! 
+            You know you need something like this in your life
+        to help you realize your deepest dreams. <br>
+         Sign up <em>now</em> to get started. <br> 
+        <br> You know you want to.</h3>
+
+        <form class="sign-up-form" action="#" onsubmit="return false">
+            <div class="form-inputs-box">
+            <h3>Let's do this!</h3>
+            <div class="form-row-container">
+                <div class="input-group"><label for="first_name">First Name</label>
+                <input type="text" id="first_name" required>
+                </div>
+                <div class="input-group"> <label for="last_name">Last Name</label>
+                <input type="text" id="last_name" required>
+                </div>
+                <div class="input-group"> <label for="email">Email</label>
+                <input type="email" id="email" required>
+                </div>
+                <div class="input-group"> <label for="phone_number">Phone Number</label>
+                <input type="tel" id="phone_number">
+                </div>
+                <div class="input-group"> <label for="password">Password</label>
+                <input type="password" id="password" required>
+                </div>
+                <div class="input-group"> <label for="confirm_password">Confirm Password</label>
+                <input type="password" id="confirm_password" onkeyup="checkPasswordMatch();" required>
+                <span id='message'></span>
+                </div>
+
+                </div>
+                </div>
+
+                 <div class="submit-section">   
+            <button class="submit-btn" type="submit" id="submit-btn">Create Account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+            </div>
+                 </form>
+           
+
+      </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>

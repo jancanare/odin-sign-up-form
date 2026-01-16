@@ -1,0 +1,178 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #596D48;
+}
+
+.split-main {
+    display: flex;
+    width: 1000px;
+    height: 700px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    background-color: white; /* Ensure the right side isn't transparent */
+}
+
+/* SIDEBAR - Fixed height to 100% of the split-main */
+.sidebar {
+    flex: 0 0 400px; /* Do not grow, do not shrink, stay 400px */
+    background-image: url(odinsignup.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+.sidebar p {
+    margin-top: auto; /* This acts like a spring and pushes the text to the bottom */
+    margin-bottom: 20px; /* Gives it a little breathing room from the bottom edge */
+    font-size: 0.7rem;
+    color: white;
+}
+
+/* FORM CONTAINER - The right panel */
+.form-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centers the 3 sections vertically */
+    padding: 0; /* Removed padding so the box can stretch edge-to-edge */
+}
+
+@font-face {
+    font-family: 'Norse'; /* This is the nickname you'll use in your CSS */
+    src: url('norse.ttf'); /* Ensure the path is correct based on where the file is */
+}
+
+/* Then apply it to your logo */
+.logo-container h1 {
+    font-family: 'Norse', sans-serif;
+    font-size: 48px;
+    letter-spacing: 2px;
+    color: white;
+    margin: 0;
+}
+
+.logo-container {
+    display: flex;
+    align-items: flex-end;     /* Aligns them vertically in the middle */
+    justify-content: center;  /* Aligns them horizontally in the middle */
+    gap: 10px;               /* Space between the image and the text */
+    
+    /* Optional: If you want a background bar like in the Odin design */
+    background-color: rgba(0, 0, 0, 0.5); 
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 150px;       /* Pushes the logo down from the top of the sidebar */
+}
+
+/* Resize the Image */
+.logo-container img {
+    height: 60px;            /* Control size via height to keep aspect ratio */
+    width: auto;
+}
+
+/* The Intro Text at the top */
+.form-container > h3 {
+    padding: 0 40px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* THE BOXED SECTION - The middle strip */
+.form-inputs-box {
+    background-color: #f9fafb; /* Light grey to contrast with white main */
+    padding: 30px 40px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05); /* Inner shadow for depth */
+    width: 100%;
+    box-sizing: border-box; /* Crucial: padding won't add to width */
+}
+
+.form-inputs-box h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* FLEX GRID FOR INPUTS */
+.form-row-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+.input-group {
+    /* 45% ensures two fit side-by-side with a gap */
+    flex: 1 1 45%; 
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUT STYLING */
+.sign-up-form label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.sign-up-form input {
+    padding: 8px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+}
+
+/* Validation styling */
+.error {
+    border: 1px solid red !important;
+}
+
+#message {
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* SUBMIT SECTION */
+.submit-section {
+    padding: 40px 40px;
+}
+
+button {
+    background-color: #596D48;
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4a5c3b;
+}
+
+p {
+    font-size: 12px;
+}
+
+/* Target the link specifically inside the submit section */
+.submit-section a {
+    color: #596D48; /* Use the same green as your button for consistency */
+    text-decoration: none; /* Removes the default underline */
+    font-weight: bold;
+}
+
+/* Change appearance when the user hovers over it */
+.submit-section a:hover {
+    color: #265828; /* A slightly darker green on hover */
+    text-decoration: underline; /* Adds the underline back only when hovering */
+}
